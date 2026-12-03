@@ -1,46 +1,46 @@
 {
-  "updated_at": "2026-12-02T00:58:35.684985+00:00",
+  "updated_at": "2026-12-03T01:14:45.274840+00:00",
   "results": [
     {
       "code": "2330",
       "symbol": "2330.TW",
       "ok": true,
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "count": 485
     },
     {
       "code": "2301",
       "symbol": "2301.TW",
       "ok": true,
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "count": 485
     },
     {
       "code": "2327",
       "symbol": "2327.TW",
       "ok": true,
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "count": 485
     },
     {
       "code": "2377",
       "symbol": "2377.TW",
       "ok": true,
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "count": 485
     },
     {
       "code": "4542",
       "symbol": "4542.TWO",
       "ok": true,
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "count": 485
     },
     {
       "code": "3498",
       "symbol": "3498.TWO",
       "ok": true,
-      "last_date": "2026-12-01",
+      "last_date": "2026-12-02",
       "count": 485
     },
     {
@@ -48,7 +48,7 @@
       "symbol": "NVDA",
       "ok": true,
       "last_date": "2026-12-01",
-      "count": 501
+      "count": 500
     },
     {
       "code": "CRWV",
@@ -62,7 +62,7 @@
       "symbol": "TSLA",
       "ok": true,
       "last_date": "2026-12-01",
-      "count": 501
+      "count": 500
     }
   ]
 }
