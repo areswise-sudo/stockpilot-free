@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:28:25.423459+00:00",
+  "updated_at": "2026-12-05T00:12:54.770969+00:00",
   "results": [
     {
       "code": "2330",
@@ -47,22 +47,22 @@
       "code": "NVDA",
       "symbol": "NVDA",
       "ok": true,
-      "last_date": "2026-12-02",
-      "count": 500
+      "last_date": "2026-12-04",
+      "count": 501
     },
     {
       "code": "CRWV",
       "symbol": "CRWV",
       "ok": true,
-      "last_date": "2026-12-02",
-      "count": 423
+      "last_date": "2026-12-04",
+      "count": 425
     },
     {
       "code": "TSLA",
       "symbol": "TSLA",
       "ok": true,
-      "last_date": "2026-12-02",
-      "count": 500
+      "last_date": "2026-12-04",
+      "count": 501
     }
   ]
 }
